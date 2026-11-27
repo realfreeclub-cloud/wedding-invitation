@@ -1,96 +1,123 @@
 import React from 'react';
 import champagne from '../assets/champagne.png';
+import { useLanguage } from '../hooks/useLanguage';
 
 const DressCode = () => {
+    const { t, language } = useLanguage();
+
+    const themes = [
+        {
+            day: language === 'hi' ? '7 दिसम्बर 2026' : '7 DECEMBER, 2026',
+            event: language === 'hi' ? 'हल्दी एवं मेहंदी' : 'Haldi & Mehndi',
+            themeLabel: language === 'hi' ? 'परिधान थीम' : 'THEME',
+            theme: language === 'hi' ? 'हल्दी पीला एवं मयूर हरा' : 'Mustard Yellow & Forest Green',
+            color: '#A67C00'
+        },
+        {
+            day: language === 'hi' ? '7 दिसम्बर 2026' : '7 DECEMBER, 2026',
+            event: language === 'hi' ? 'मंडप एवं प्रीतिभोज' : 'Mandap & Preeti Bhoj',
+            themeLabel: language === 'hi' ? 'परिधान थीम' : 'THEME',
+            theme: language === 'hi' ? 'शाही भारतीय उत्सव परिधान' : 'Regal Traditional Festive',
+            color: 'var(--primary)'
+        },
+        {
+            day: language === 'hi' ? '8 दिसम्बर 2026' : '8 DECEMBER, 2026',
+            event: language === 'hi' ? 'टीका समारोह' : 'Tika Ceremony',
+            themeLabel: language === 'hi' ? 'परिधान थीम' : 'THEME',
+            theme: language === 'hi' ? 'सौम्य पारंपरिक परिधान' : 'Graceful Ethnic & Pastel Hues',
+            color: '#B8860B'
+        },
+        {
+            day: language === 'hi' ? '9 दिसम्बर 2026' : '9 DECEMBER, 2026',
+            event: language === 'hi' ? 'शुभ विवाह / बारात' : 'Shubh Vivah (Wedding)',
+            themeLabel: language === 'hi' ? 'परिधान थीम' : 'THEME',
+            theme: language === 'hi' ? 'शाही राजपूताना वैभव' : 'Royal Rajputana Splendor',
+            color: '#835D2F'
+        }
+    ];
+
     return (
-        <section className="section reveal" style={{ backgroundColor: '#F9F8F6', padding: '120px 0' }}>
-            <div className="container">
-                <div className="reveal">
-                    <img src={champagne} alt="Champagne" className="decoration-img floating" style={{ width: '100px', marginBottom: '40px' }} />
-                    <h2 style={{ fontSize: '5.5rem', marginBottom: '20px', color: 'var(--primary)' }}>Dress Code</h2>
+        <section className="section reveal" style={{ backgroundColor: '#F9F8F6', padding: '110px 0' }}>
+            <div className="container" style={{ maxWidth: '1200px' }}>
+                <div className="reveal" style={{ textAlign: 'center' }}>
+                    <img src={champagne} alt="Champagne" className="decoration-img floating" style={{ width: '90px', marginBottom: '30px' }} />
+                    <h2 style={{ 
+                        fontSize: 'clamp(3rem, 6.5vw, 5rem)', 
+                        marginBottom: '15px', 
+                        color: 'var(--primary)',
+                        fontFamily: 'var(--font-display)' 
+                    }}>
+                        {t('dress_code_title')}
+                    </h2>
                     <p style={{
                         maxWidth: '600px',
-                        margin: '0 auto 60px auto',
+                        margin: '0 auto 50px auto',
                         fontSize: '1.2rem',
                         color: 'var(--accent)',
                         fontFamily: 'var(--font-serif)',
                         fontStyle: 'italic'
                     }}>
-                        "Elegance is the only beauty that never fades"
+                        "{language === 'hi' ? 'उत्सव की शोभा आपके पावन परिधानों से है...' : 'Elegance is the only beauty that never fades'}"
                     </p>
 
-                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '30px', maxWidth: '1200px', margin: '0 auto' }}>
-                        {/* Day 1: Mehndi */}
-                        <div style={{
-                            padding: '40px 30px',
-                            background: 'white',
-                            borderRadius: '30px',
-                            boxShadow: '0 20px 40px rgba(0,0,0,0.03)',
-                            border: '1px solid rgba(131, 93, 47, 0.05)',
-                            textAlign: 'center'
-                        }}>
-                            <p style={{ fontFamily: 'var(--font-sans)', letterSpacing: '3px', textTransform: 'uppercase', fontSize: '0.65rem', color: 'var(--accent)', marginBottom: '15px', fontWeight: 'bold' }}>
-                                DAY 1: 18 APRIL, 2026
-                            </p>
-                            <h3 style={{ fontSize: '2.5rem', marginBottom: '10px', color: 'var(--primary)', fontFamily: 'var(--font-display)' }}>Mehndi</h3>
-                            <div style={{ height: '1px', background: 'var(--accent)', width: '30px', margin: '0 auto 15px auto', opacity: 0.3 }}></div>
-                            <p style={{ color: 'var(--accent)', fontSize: '0.85rem', fontWeight: 'bold', textTransform: 'uppercase', letterSpacing: '2px', marginBottom: '10px' }}>Theme</p>
-                            <p style={{ color: '#2D4B2D', fontSize: '1.2rem', fontWeight: '600', fontFamily: 'var(--font-serif)' }}>Forest Green</p>
-                        </div>
-
-                        {/* Day 1: Sagan/Cocktail */}
-                        <div style={{
-                            padding: '40px 30px',
-                            background: 'white',
-                            borderRadius: '30px',
-                            boxShadow: '0 20px 40px rgba(0,0,0,0.03)',
-                            border: '1px solid rgba(131, 93, 47, 0.05)',
-                            textAlign: 'center'
-                        }}>
-                            <p style={{ fontFamily: 'var(--font-sans)', letterSpacing: '3px', textTransform: 'uppercase', fontSize: '0.65rem', color: 'var(--accent)', marginBottom: '15px', fontWeight: 'bold' }}>
-                                DAY 1: 18 APRIL, 2026
-                            </p>
-                            <h3 style={{ fontSize: '2.5rem', marginBottom: '10px', color: 'var(--primary)', fontFamily: 'var(--font-display)' }}>Sagan / Cocktail</h3>
-                            <div style={{ height: '1px', background: 'var(--accent)', width: '30px', margin: '0 auto 15px auto', opacity: 0.3 }}></div>
-                            <p style={{ color: 'var(--accent)', fontSize: '0.85rem', fontWeight: 'bold', textTransform: 'uppercase', letterSpacing: '2px', marginBottom: '10px' }}>Theme</p>
-                            <p style={{ color: 'var(--primary)', fontSize: '1.2rem', fontWeight: '600', fontFamily: 'var(--font-serif)' }}>Glitz and Glamorous</p>
-                        </div>
-
-                        {/* Day 2: Haldi/Pool Party */}
-                        <div style={{
-                            padding: '40px 30px',
-                            background: 'white',
-                            borderRadius: '30px',
-                            boxShadow: '0 20px 40px rgba(0,0,0,0.03)',
-                            border: '1px solid rgba(131, 93, 47, 0.05)',
-                            textAlign: 'center'
-                        }}>
-                            <p style={{ fontFamily: 'var(--font-sans)', letterSpacing: '3px', textTransform: 'uppercase', fontSize: '0.65rem', color: 'var(--accent)', marginBottom: '15px', fontWeight: 'bold' }}>
-                                DAY 2: 19 APRIL, 2026
-                            </p>
-                            <h3 style={{ fontSize: '2.5rem', marginBottom: '10px', color: 'var(--primary)', fontFamily: 'var(--font-display)' }}>Haldi / Pool Party</h3>
-                            <div style={{ height: '1px', background: 'var(--accent)', width: '30px', margin: '0 auto 15px auto', opacity: 0.3 }}></div>
-                            <p style={{ color: 'var(--accent)', fontSize: '0.85rem', fontWeight: 'bold', textTransform: 'uppercase', letterSpacing: '2px', marginBottom: '10px' }}>Theme</p>
-                            <p style={{ color: '#D81B60', fontSize: '1.2rem', fontWeight: '600', fontFamily: 'var(--font-serif)' }}>The Pink</p>
-                        </div>
-
-                        {/* Day 2: Wedding */}
-                        <div style={{
-                            padding: '40px 30px',
-                            background: 'white',
-                            borderRadius: '30px',
-                            boxShadow: '0 20px 40px rgba(0,0,0,0.03)',
-                            border: '1px solid rgba(131, 93, 47, 0.05)',
-                            textAlign: 'center'
-                        }}>
-                            <p style={{ fontFamily: 'var(--font-sans)', letterSpacing: '3px', textTransform: 'uppercase', fontSize: '0.65rem', color: 'var(--accent)', marginBottom: '15px', fontWeight: 'bold' }}>
-                                DAY 2: 19 APRIL, 2026
-                            </p>
-                            <h3 style={{ fontSize: '2.5rem', marginBottom: '10px', color: 'var(--primary)', fontFamily: 'var(--font-display)' }}>Wedding</h3>
-                            <div style={{ height: '1px', background: 'var(--accent)', width: '30px', margin: '0 auto 15px auto', opacity: 0.3 }}></div>
-                            <p style={{ color: 'var(--accent)', fontSize: '0.85rem', fontWeight: 'bold', textTransform: 'uppercase', letterSpacing: '2px', marginBottom: '10px' }}>Theme</p>
-                            <p style={{ color: 'var(--primary)', fontSize: '1.2rem', fontWeight: '600', fontFamily: 'var(--font-serif)' }}>Royal Indian Tradition</p>
-                        </div>
+                    <div style={{ 
+                        display: 'grid', 
+                        gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', 
+                        gap: '25px', 
+                        maxWidth: '1200px', 
+                        margin: '0 auto' 
+                    }}>
+                        {themes.map((th, index) => (
+                            <div key={index} style={{
+                                padding: '40px 25px',
+                                background: 'white',
+                                borderRadius: '30px',
+                                boxShadow: '0 20px 40px rgba(0,0,0,0.03)',
+                                border: '1px solid rgba(131, 93, 47, 0.08)',
+                                textAlign: 'center',
+                                transition: 'transform 0.3s ease'
+                            }}>
+                                <p style={{ 
+                                    fontFamily: 'var(--font-sans)', 
+                                    letterSpacing: '3px', 
+                                    textTransform: 'uppercase', 
+                                    fontSize: '0.7rem', 
+                                    color: 'var(--accent)', 
+                                    marginBottom: '15px', 
+                                    fontWeight: 'bold' 
+                                }}>
+                                    {th.day}
+                                </p>
+                                <h3 style={{ 
+                                    fontSize: '2.2rem', 
+                                    marginBottom: '10px', 
+                                    color: 'var(--primary)', 
+                                    fontFamily: 'var(--font-display)' 
+                                }}>
+                                    {th.event}
+                                </h3>
+                                <div style={{ height: '1px', background: 'var(--accent)', width: '30px', margin: '0 auto 15px auto', opacity: 0.3 }}></div>
+                                <p style={{ 
+                                    color: 'var(--accent)', 
+                                    fontSize: '0.75rem', 
+                                    fontWeight: 'bold', 
+                                    textTransform: 'uppercase', 
+                                    letterSpacing: '2px', 
+                                    marginBottom: '8px' 
+                                }}>
+                                    {th.themeLabel}
+                                </p>
+                                <p style={{ 
+                                    color: th.color, 
+                                    fontSize: '1.15rem', 
+                                    fontWeight: '600', 
+                                    fontFamily: 'var(--font-serif)',
+                                    margin: 0 
+                                }}>
+                                    {th.theme}
+                                </p>
+                            </div>
+                        ))}
                     </div>
                 </div>
             </div>

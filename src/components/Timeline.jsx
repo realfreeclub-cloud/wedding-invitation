@@ -1,132 +1,171 @@
 import React from 'react';
 import floral from '../assets/floral.png';
+import { useLanguage } from '../hooks/useLanguage';
 
 const Timeline = () => {
+    const { t, language } = useLanguage();
+
     const events = [
         {
-            day: 'Saturday, April 18th',
-            title: 'Mehndi Ceremony',
-            time: '11:00 AM',
-            description: 'A vibrant start with henna and traditional music amidst a Forest Green theme.'
+            date: language === 'hi' ? '7 दिसम्बर 2026' : '7 December 2026',
+            day: language === 'hi' ? 'सोमवार' : 'Monday',
+            title: language === 'hi' ? 'हल्दी एवं मेहंदी उत्सव' : 'Haldi / Mehndi Ceremony',
+            time: language === 'hi' ? 'प्रातः काल से' : 'Morning Onwards',
+            venue: language === 'hi' ? 'ग्राम कुदरी, गरौठा, झाँसी' : 'Village Kudri, Garautha, Jhansi',
+            description: language === 'hi'
+                ? 'उल्लास, पवित्र हल्दी के लेप और पारंपरिक मेहंदी की मधुर धुनों के साथ उत्सव का शुभारंभ।'
+                : 'A sacred and joyous beginning with auspicious turmeric, vibrant henna, and traditional folk rhythms.'
         },
         {
-            day: 'Saturday, April 18th',
-            title: 'Sagan & Cocktail',
-            time: '07:30 PM',
-            description: 'An evening of Glitz and Glamour with dinner and drinks.'
+            date: language === 'hi' ? '7 दिसम्बर 2026' : '7 December 2026',
+            day: language === 'hi' ? 'सोमवार' : 'Monday',
+            title: language === 'hi' ? 'मंडप एवं प्रीतिभोज' : 'Mandap / Preeti Bhoj',
+            time: language === 'hi' ? 'सायं 4:00 बजे से प्रभु इच्छा तक' : 'From 4:00 PM Onwards',
+            venue: language === 'hi' ? 'ग्राम व पोस्ट कुदरी, गरौठा, झाँसी' : 'Village & Post Kudri, Garautha, Jhansi',
+            description: language === 'hi'
+                ? 'मंडप पूजन उपरांत आप सभी सम्मानित अतिथियों के लिए भव्य प्रीतिभोज का पावन आयोजन।'
+                : 'Mandap sacred rituals followed by the royal wedding feast (Preeti Bhoj) in honor of our esteemed guests.'
         },
         {
-            day: 'Sunday, April 19th',
-            title: 'Haldi & Pool Party',
-            time: '10:00 AM',
-            description: 'Fueling the fun with "The Pink" theme and joyous celebrations.'
+            date: language === 'hi' ? '8 दिसम्बर 2026' : '8 December 2026',
+            day: language === 'hi' ? 'मंगलवार' : 'Tuesday',
+            title: language === 'hi' ? 'टीका समारोह' : 'Tika Ceremony',
+            time: language === 'hi' ? 'शुभ मुहुर्त में' : 'Auspicious Muhurat',
+            venue: language === 'hi' ? 'पारंपरिक रीति अनुसार' : 'Traditional Auspicious Hours',
+            description: language === 'hi'
+                ? 'बुजुर्गों के पावन आशीर्वाद, तिलक व शगुन के साथ वैवाहिक बंधनों की पवित्र रस्में।'
+                : 'Auspicious pre-wedding tilak rituals, seeking heartfelt blessings from elders and family members.'
         },
         {
-            day: 'Sunday, April 19th',
-            title: 'The Wedding',
-            time: '07:30 PM',
-            description: 'The Royal Indian Wedding Ceremony where two souls become one.'
+            date: language === 'hi' ? '9 दिसम्बर 2026' : '9 December 2026',
+            day: language === 'hi' ? 'बुधवार' : 'Wednesday',
+            title: language === 'hi' ? 'विवाह संस्कार / बारात आगमन' : 'Arrival of the Bride / Shubh Vivah',
+            time: language === 'hi' ? 'सायं काल से' : 'Evening Onwards',
+            venue: language === 'hi' ? 'रॉयल गार्डन, दिबियापुर, औरैया' : 'Royal Garden, Dibiyapur, Auraiya',
+            description: language === 'hi'
+                ? 'शाही बारात प्रस्थान, जयमाला एवं सात फेरों के साथ परिणय सूत्र में बंधने का पावन क्षण।'
+                : 'Grand royal wedding ceremony, Vedic Vivah Sanskar, Seven Vows (Phere), and eternal union of two souls.'
         }
     ];
 
     return (
-        <section className="section reveal" style={{ backgroundColor: '#F9F8F6', padding: '120px 0' }}>
-            <div className="container">
-                <div style={{ marginBottom: '80px' }}>
-                    <img src={floral} alt="Floral" className="decoration-img floating" style={{ width: '100px', marginBottom: '30px' }} />
-                    <h2 style={{ fontSize: '5rem', color: 'var(--primary)' }}>The Celebration</h2>
-                    <p style={{ letterSpacing: '3px', textTransform: 'uppercase', fontSize: '0.9rem', color: 'var(--accent)', marginTop: '10px' }}>
-                        Our Schedule of Events
+        <section className="section reveal" style={{ backgroundColor: '#FDFCFB', padding: '110px 0' }}>
+            <div className="container" style={{ maxWidth: '1050px' }}>
+                <div style={{ marginBottom: '70px', textAlign: 'center' }}>
+                    <img src={floral} alt="Floral" className="decoration-img floating" style={{ width: '90px', marginBottom: '25px' }} />
+                    <h2 style={{ 
+                        fontSize: 'clamp(3rem, 6.5vw, 5rem)', 
+                        color: 'var(--primary)',
+                        fontFamily: 'var(--font-display)' 
+                    }}>
+                        {t('timeline_title')}
+                    </h2>
+                    <p style={{ letterSpacing: '4px', textTransform: 'uppercase', fontSize: '0.9rem', color: 'var(--accent)', marginTop: '10px', fontWeight: 'bold' }}>
+                        {t('timeline_subtitle')}
                     </p>
                 </div>
 
-                <div style={{ position: 'relative', maxWidth: '1000px', margin: '0 auto' }}>
-                    {/* Vertical Line */}
-                    <div style={{
-                        position: 'absolute',
-                        left: '50%',
-                        transform: 'translateX(-50%)',
-                        width: '2px',
-                        height: '100%',
-                        background: 'linear-gradient(to bottom, transparent, var(--accent), transparent)',
-                        opacity: '0.3'
-                    }}></div>
+                <div style={{ position: 'relative', maxWidth: '950px', margin: '0 auto' }}>
+                    {/* Schedule Cards Stack / Timeline */}
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '30px' }}>
+                        {events.map((event, index) => (
+                            <div 
+                                key={index} 
+                                className="reveal" 
+                                style={{
+                                    background: '#FFFFFF',
+                                    borderRadius: '30px',
+                                    border: '1px solid rgba(197, 164, 109, 0.3)',
+                                    boxShadow: '0 15px 45px rgba(131, 93, 47, 0.05)',
+                                    padding: '35px 40px',
+                                    display: 'grid',
+                                    gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))',
+                                    gap: '25px',
+                                    alignItems: 'center',
+                                    transition: 'all 0.3s ease',
+                                    position: 'relative',
+                                    overflow: 'hidden'
+                                }}
+                            >
+                                {/* Left Gold Accent Bar */}
+                                <div style={{
+                                    position: 'absolute',
+                                    left: 0,
+                                    top: 0,
+                                    bottom: 0,
+                                    width: '6px',
+                                    background: index === 3 ? 'var(--primary)' : 'var(--accent)'
+                                }}></div>
 
-                    {events.map((event, index) => (
-                        <div key={index} className="reveal" style={{
-                            display: 'flex',
-                            justifyContent: index % 2 === 0 ? 'flex-start' : 'flex-end',
-                            textAlign: index % 2 === 0 ? 'right' : 'left',
-                            marginBottom: '60px',
-                            width: '100%',
-                            position: 'relative'
-                        }}>
-                            {/* Dot */}
-                            <div style={{
-                                position: 'absolute',
-                                left: '50%',
-                                top: '40px',
-                                transform: 'translateX(-50%)',
-                                width: '16px',
-                                height: '16px',
-                                background: 'var(--primary)',
-                                borderRadius: '50%',
-                                zIndex: 10,
-                                border: '3px solid white',
-                                boxShadow: '0 0 10px rgba(0,0,0,0.1)'
-                            }}></div>
+                                {/* Date & Day Badge */}
+                                <div style={{ textAlign: 'left' }}>
+                                    <div style={{
+                                        display: 'inline-block',
+                                        padding: '5px 16px',
+                                        background: 'rgba(197, 164, 109, 0.15)',
+                                        color: 'var(--primary)',
+                                        borderRadius: '50px',
+                                        fontSize: '0.75rem',
+                                        fontFamily: 'var(--font-sans)',
+                                        fontWeight: 'bold',
+                                        letterSpacing: '2px',
+                                        textTransform: 'uppercase',
+                                        marginBottom: '10px'
+                                    }}>
+                                        {event.day}
+                                    </div>
+                                    <h4 style={{
+                                        fontSize: '1.4rem',
+                                        fontFamily: 'var(--font-serif)',
+                                        color: 'var(--primary)',
+                                        fontWeight: 'bold',
+                                        margin: '0 0 5px 0'
+                                    }}>
+                                        {event.date}
+                                    </h4>
+                                    <p style={{
+                                        fontFamily: 'var(--font-sans)',
+                                        fontSize: '0.85rem',
+                                        color: 'var(--accent)',
+                                        fontWeight: '600',
+                                        margin: 0
+                                    }}>
+                                        ⏰ {event.time}
+                                    </p>
+                                </div>
 
-                            {/* Card */}
-                            <div style={{
-                                width: '42%',
-                                padding: '40px',
-                                background: 'white',
-                                borderRadius: '30px',
-                                boxShadow: '0 20px 60px rgba(0,0,0,0.04)',
-                                border: '1px solid rgba(131, 93, 47, 0.05)',
-                                transition: 'transform 0.3s ease',
-                                cursor: 'default'
-                            }}>
-                                <p style={{
-                                    fontFamily: 'var(--font-sans)',
-                                    fontSize: '0.75rem',
-                                    color: 'var(--accent)',
-                                    fontWeight: 'bold',
-                                    textTransform: 'uppercase',
-                                    letterSpacing: '3px',
-                                    marginBottom: '15px'
-                                }}>
-                                    {event.day}
-                                </p>
-                                <h3 style={{ 
-                                    fontSize: '2.4rem', 
-                                    margin: '0 0 10px 0', 
-                                    lineHeight: 1.1,
-                                    color: 'var(--primary)',
-                                    fontFamily: 'var(--font-display)'
-                                }}>
-                                    {event.title}
-                                </h3>
-                                <p style={{
-                                    fontSize: '1.1rem',
-                                    color: 'var(--secondary)',
-                                    fontStyle: 'italic',
-                                    marginBottom: '15px',
-                                    fontWeight: '500'
-                                }}>
-                                    {event.time}
-                                </p>
-                                <p style={{
-                                    fontSize: '1rem',
-                                    color: '#777',
-                                    lineHeight: 1.6,
-                                    fontFamily: 'var(--font-sans)'
-                                }}>
-                                    {event.description}
-                                </p>
+                                {/* Ceremony Title & Description */}
+                                <div style={{ textAlign: 'left' }}>
+                                    <h3 style={{
+                                        fontSize: 'clamp(1.8rem, 3.5vw, 2.5rem)',
+                                        color: 'var(--primary)',
+                                        fontFamily: 'var(--font-display)',
+                                        margin: '0 0 10px 0'
+                                    }}>
+                                        {event.title}
+                                    </h3>
+                                    <p style={{
+                                        fontFamily: 'var(--font-serif)',
+                                        fontSize: '1.05rem',
+                                        color: 'var(--secondary)',
+                                        lineHeight: 1.6,
+                                        margin: '0 0 10px 0'
+                                    }}>
+                                        {event.description}
+                                    </p>
+                                    <p style={{
+                                        fontFamily: 'var(--font-sans)',
+                                        fontSize: '0.8rem',
+                                        color: '#777',
+                                        fontWeight: '500',
+                                        margin: 0
+                                    }}>
+                                        📍 {event.venue}
+                                    </p>
+                                </div>
                             </div>
-                        </div>
-                    ))}
+                        ))}
+                    </div>
                 </div>
             </div>
         </section>

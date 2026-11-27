@@ -1,120 +1,252 @@
 import React from 'react';
+import { useLanguage } from '../hooks/useLanguage';
+import floral from '../assets/floral.png';
 
 const InvitationDetail = () => {
+    const { t, language } = useLanguage();
+
     return (
-        <section className="section" style={{ backgroundColor: '#fff', padding: '100px 0' }}>
-            <div className="container">
-                <div className="reveal" style={{ maxWidth: '900px', margin: '0 auto', textAlign: 'center' }}>
+        <section className="section" style={{ backgroundColor: '#fff', padding: '100px 0 80px 0' }}>
+            <div className="container" style={{ maxWidth: '1150px' }}>
+                <div className="reveal" style={{ textAlign: 'center' }}>
                     
-                    {/* Shloka Section */}
-                    <div style={{ marginBottom: '60px' }}>
-                        <p style={{ fontSize: '1.4rem', color: 'var(--primary)', fontWeight: 'bold', marginBottom: '15px' }}>
-                            ॥ श्री गणेशाय नमः ॥
-                        </p>
-                        <p style={{ 
-                            fontSize: '1.1rem', 
-                            color: 'var(--accent)', 
-                            fontStyle: 'italic', 
-                            lineHeight: 1.8,
-                            maxWidth: '600px',
-                            margin: '0 auto'
-                        }}>
-                            विघ्न हरण मंगल करण, श्री गणपति महाराज ।<br />
-                            प्रथम निमंत्रण आपको, पूरण कीज्यो काज ॥
-                        </p>
-                    </div>
-
-                    <div style={{ marginBottom: '50px' }}>
-                        <h2 style={{ fontSize: '3.5rem', marginBottom: '20px', color: 'var(--primary)', fontFamily: 'var(--font-display)' }}>
-                            A Wedding Invitation
-                        </h2>
-                        <p style={{ letterSpacing: '3px', textTransform: 'uppercase', fontSize: '1.1rem', color: 'var(--accent)', fontWeight: 'bold' }}>
-                            Sunday, 19th April 2026
-                        </p>
-                    </div>
-
-                    {/* Formal Invitation Text */}
-                    <div style={{ marginBottom: '60px', padding: '0 20px' }}>
-                        <p style={{ fontSize: '1.2rem', color: 'var(--secondary)', lineHeight: 1.8, fontFamily: 'var(--font-serif)' }}>
-                            Mrs. Navita & Mr. Om Prakash Nagpal solicit your gracious presence and blessings on the auspicious occasion of the Wedding Ceremony of their beloved son
-                        </p>
-                        <h3 style={{ fontSize: '6rem', margin: '30px 0', color: 'var(--primary)', fontFamily: 'var(--font-display)' }}>
-                            Anshul
-                        </h3>
-                        <p style={{ fontSize: '0.9rem', color: 'var(--accent)', marginBottom: '20px', fontStyle: 'italic' }}>
-                            (Grand S/o Smt. Rajrani Nagpal & Late. Sh Manohar Lal Nagpal)
-                        </p>
-                        <p style={{ fontSize: '1.5rem', color: 'var(--accent)', margin: '20px 0', fontFamily: 'var(--font-display)' }}>
-                            with
-                        </p>
-                        <h3 style={{ fontSize: '6rem', margin: '30px 0', color: 'var(--primary)', fontFamily: 'var(--font-display)' }}>
-                            Garima
-                        </h3>
-                        <p style={{ fontSize: '0.9rem', color: 'var(--accent)', marginBottom: '40px', fontStyle: 'italic' }}>
-                            (D/o Smt. Alka Sh Bharat Bhushan Arora)
-                        </p>
-                    </div>
-
-                    {/* Family & RSVP Details Grid */}
-                    <div style={{ 
-                        display: 'grid', 
-                        gridTemplateColumns: '1fr 1fr', 
-                        gap: '40px', 
-                        textAlign: 'left',
-                        background: '#FDFCFB',
-                        padding: '60px',
-                        borderRadius: '40px',
-                        border: '1px solid rgba(131, 93, 47, 0.05)',
-                        marginTop: '60px'
+                    <p style={{
+                        letterSpacing: '4px',
+                        textTransform: 'uppercase',
+                        fontSize: '0.85rem',
+                        color: 'var(--accent)',
+                        fontWeight: 'bold',
+                        marginBottom: '10px'
                     }}>
-                        <div>
-                            <h4 style={{ color: 'var(--primary)', fontSize: '1.2rem', marginBottom: '20px', borderBottom: '1px solid var(--accent)', display: 'inline-block' }}>R.S.V.P.</h4>
-                            <ul style={{ listStyle: 'none', padding: 0, color: 'var(--secondary)', lineHeight: 2, fontSize: '0.95rem' }}>
-                                <li>Nagpal Family</li>
-                                <li>Arora Family</li>
-                                <li>Mongia Family</li>
-                                <li>Bewal Family</li>
-                                <li>Khetarpal Family</li>
-                            </ul>
-                        </div>
-                        
-                        <div>
-                            <h4 style={{ color: 'var(--primary)', fontSize: '1.2rem', marginBottom: '20px', borderBottom: '1px solid var(--accent)', display: 'inline-block' }}>Cordial Invitation From:</h4>
-                            <p style={{ color: 'var(--secondary)', fontWeight: 'bold', marginBottom: '10px' }}>Mrs. Navita & Mr. Om Prakash Nagpal</p>
-                            <p style={{ color: 'var(--accent)', fontSize: '0.85rem' }}>
-                                Mob.: 9811120592, 9999359385<br />
-                                9873265046, 9811256185
-                            </p>
-                        </div>
+                        ॥ परिणय सूत्र बंधन ॥
+                    </p>
 
-                        <div>
-                            <h4 style={{ color: 'var(--primary)', fontSize: '1.2rem', marginBottom: '20px', borderBottom: '1px solid var(--accent)', display: 'inline-block' }}>Sweet Invitation:</h4>
-                            <p style={{ color: 'var(--secondary)', lineHeight: 1.6, fontSize: '0.9rem' }}>
-                                Naman Nagpal, Evansh Khetarpal,<br />
-                                Samarth Nagpal, Chaitanya Mongia,<br />
-                                Misha Arora
-                            </p>
-                        </div>
+                    <h2 style={{ 
+                        fontSize: 'clamp(3rem, 7vw, 4.8rem)', 
+                        marginBottom: '15px', 
+                        color: 'var(--primary)', 
+                        fontFamily: 'var(--font-display)' 
+                    }}>
+                        {language === 'hi' ? 'वर एवं वधू परिचय' : 'Groom & Bride Introduction'}
+                    </h2>
 
-                        <div>
-                            <h4 style={{ color: 'var(--primary)', fontSize: '1.2rem', marginBottom: '20px', borderBottom: '1px solid var(--accent)', display: 'inline-block' }}>Best Compliments From:</h4>
-                            <p style={{ color: 'var(--secondary)', fontSize: '0.9rem' }}>
-                                All Relatives & Friends
-                            </p>
-                        </div>
-                    </div>
+                    <p style={{
+                        maxWidth: '750px',
+                        margin: '0 auto 60px auto',
+                        fontSize: '1.15rem',
+                        color: 'var(--secondary)',
+                        fontFamily: 'var(--font-serif)',
+                        fontStyle: 'italic'
+                    }}>
+                        {language === 'hi'
+                            ? "ईश्वर की असीम कृपा से दो पावन परिवारों का मिलन और एक नए सफर की शुरुआत..."
+                            : "With the divine blessings of God and ancestors, two noble families unite in celebration..."}
+                    </p>
 
-                    {/* Closing Shloka */}
-                    <div style={{ marginTop: '80px', opacity: 0.8 }}>
-                        <p style={{ 
-                            fontSize: '0.95rem', 
-                            color: 'var(--accent)', 
-                            lineHeight: 1.8,
-                            fontStyle: 'italic'
+                    {/* Royal Couple Presentation Cards */}
+                    <div style={{
+                        display: 'grid',
+                        gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
+                        gap: '40px',
+                        alignItems: 'stretch',
+                        marginBottom: '60px'
+                    }}>
+                        {/* Groom Card */}
+                        <div style={{
+                            background: 'linear-gradient(145deg, #FFFCF7 0%, #F8F3E8 100%)',
+                            border: '2px solid rgba(197, 164, 109, 0.4)',
+                            borderRadius: '35px',
+                            padding: '45px 35px',
+                            boxShadow: '0 25px 60px rgba(131, 93, 47, 0.08)',
+                            textAlign: 'center',
+                            position: 'relative',
+                            display: 'flex',
+                            flexDirection: 'column',
+                            justifyContent: 'space-between'
                         }}>
-                            ॥ श्री गणेशाय नमः ।। वक्रतुण्ड महाकाय, सूर्यकोटि समप्रभः । निर्विघ्नं कुरुमे देव सर्वकार्येषु सर्वदा ॥
-                        </p>
+                            <div>
+                                <div style={{
+                                    display: 'inline-block',
+                                    padding: '6px 20px',
+                                    background: 'var(--primary)',
+                                    color: 'white',
+                                    borderRadius: '50px',
+                                    fontFamily: 'var(--font-sans)',
+                                    fontSize: '0.75rem',
+                                    fontWeight: 'bold',
+                                    letterSpacing: '3px',
+                                    textTransform: 'uppercase',
+                                    marginBottom: '20px'
+                                }}>
+                                    {t('couple_groom_title')} • {language === 'hi' ? 'वर' : 'Groom'}
+                                </div>
+
+                                <h3 style={{
+                                    fontSize: 'clamp(2.6rem, 5vw, 3.8rem)',
+                                    color: 'var(--primary)',
+                                    fontFamily: 'var(--font-display)',
+                                    marginBottom: '15px',
+                                    lineHeight: 1.1
+                                }}>
+                                    {t('couple_groom_name')}
+                                </h3>
+
+                                <div style={{
+                                    width: '60px',
+                                    height: '2px',
+                                    background: 'var(--accent)',
+                                    margin: '0 auto 25px auto'
+                                }}></div>
+
+                                <div style={{
+                                    textAlign: 'left',
+                                    background: 'rgba(255, 255, 255, 0.75)',
+                                    padding: '25px',
+                                    borderRadius: '20px',
+                                    border: '1px solid rgba(197, 164, 109, 0.2)',
+                                    lineHeight: 1.8
+                                }}>
+                                    <p style={{
+                                        fontFamily: 'var(--font-serif)',
+                                        fontSize: '1.05rem',
+                                        color: 'var(--primary)',
+                                        fontWeight: '600',
+                                        marginBottom: '12px'
+                                    }}>
+                                        👑 {t('couple_groom_grandson')}
+                                    </p>
+                                    <p style={{
+                                        fontFamily: 'var(--font-serif)',
+                                        fontSize: '1.05rem',
+                                        color: 'var(--primary)',
+                                        fontWeight: '600',
+                                        marginBottom: '12px'
+                                    }}>
+                                        🌿 {t('couple_groom_son')}
+                                    </p>
+                                    <p style={{
+                                        fontFamily: 'var(--font-serif)',
+                                        fontSize: '0.95rem',
+                                        color: 'var(--secondary)',
+                                        margin: 0
+                                    }}>
+                                        📍 <strong>{language === 'hi' ? 'निवास:' : 'Residence:'}</strong> {t('couple_groom_residence')}
+                                    </p>
+                                </div>
+                            </div>
+
+                            <p style={{
+                                marginTop: '25px',
+                                fontFamily: 'var(--font-sans)',
+                                fontSize: '0.75rem',
+                                letterSpacing: '2px',
+                                textTransform: 'uppercase',
+                                color: 'var(--accent)',
+                                fontWeight: 'bold'
+                            }}>
+                                Tomar Dynasty • Kudri, Jhansi
+                            </p>
+                        </div>
+
+                        {/* Bride Card */}
+                        <div style={{
+                            background: 'linear-gradient(145deg, #FFFCF7 0%, #F8F3E8 100%)',
+                            border: '2px solid rgba(197, 164, 109, 0.4)',
+                            borderRadius: '35px',
+                            padding: '45px 35px',
+                            boxShadow: '0 25px 60px rgba(131, 93, 47, 0.08)',
+                            textAlign: 'center',
+                            position: 'relative',
+                            display: 'flex',
+                            flexDirection: 'column',
+                            justifyContent: 'space-between'
+                        }}>
+                            <div>
+                                <div style={{
+                                    display: 'inline-block',
+                                    padding: '6px 20px',
+                                    background: 'var(--accent)',
+                                    color: 'white',
+                                    borderRadius: '50px',
+                                    fontFamily: 'var(--font-sans)',
+                                    fontSize: '0.75rem',
+                                    fontWeight: 'bold',
+                                    letterSpacing: '3px',
+                                    textTransform: 'uppercase',
+                                    marginBottom: '20px'
+                                }}>
+                                    {t('couple_bride_title')} • {language === 'hi' ? 'वधू' : 'Bride'}
+                                </div>
+
+                                <h3 style={{
+                                    fontSize: 'clamp(2.6rem, 5vw, 3.8rem)',
+                                    color: 'var(--primary)',
+                                    fontFamily: 'var(--font-display)',
+                                    marginBottom: '15px',
+                                    lineHeight: 1.1
+                                }}>
+                                    {t('couple_bride_name')}
+                                </h3>
+
+                                <div style={{
+                                    width: '60px',
+                                    height: '2px',
+                                    background: 'var(--accent)',
+                                    margin: '0 auto 25px auto'
+                                }}></div>
+
+                                <div style={{
+                                    textAlign: 'left',
+                                    background: 'rgba(255, 255, 255, 0.75)',
+                                    padding: '25px',
+                                    borderRadius: '20px',
+                                    border: '1px solid rgba(197, 164, 109, 0.2)',
+                                    lineHeight: 1.8
+                                }}>
+                                    <p style={{
+                                        fontFamily: 'var(--font-serif)',
+                                        fontSize: '1.05rem',
+                                        color: 'var(--primary)',
+                                        fontWeight: '600',
+                                        marginBottom: '12px'
+                                    }}>
+                                        👑 {t('couple_bride_granddaughter')}
+                                    </p>
+                                    <p style={{
+                                        fontFamily: 'var(--font-serif)',
+                                        fontSize: '1.05rem',
+                                        color: 'var(--primary)',
+                                        fontWeight: '600',
+                                        marginBottom: '12px'
+                                    }}>
+                                        🌿 {t('couple_bride_daughter')}
+                                    </p>
+                                    <p style={{
+                                        fontFamily: 'var(--font-serif)',
+                                        fontSize: '0.95rem',
+                                        color: 'var(--secondary)',
+                                        margin: 0
+                                    }}>
+                                        📍 <strong>{language === 'hi' ? 'निवास:' : 'Residence:'}</strong> {t('couple_bride_residence')}
+                                    </p>
+                                </div>
+                            </div>
+
+                            <p style={{
+                                marginTop: '25px',
+                                fontFamily: 'var(--font-sans)',
+                                fontSize: '0.75rem',
+                                letterSpacing: '2px',
+                                textTransform: 'uppercase',
+                                color: 'var(--accent)',
+                                fontWeight: 'bold'
+                            }}>
+                                Gaur Dynasty • Ranepur, Kanpur Dehat
+                            </p>
+                        </div>
                     </div>
+
+                    <img src={floral} alt="" style={{ width: '90px', margin: '0 auto', opacity: 0.6 }} />
 
                 </div>
             </div>

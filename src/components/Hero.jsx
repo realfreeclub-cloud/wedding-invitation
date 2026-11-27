@@ -1,8 +1,11 @@
 import React from 'react';
 import heroVideo from '../assets/hero-video-ref.mp4';
 import { motion as Motion } from 'motion/react';
+import { useLanguage } from '../hooks/useLanguage';
 
 const Hero = () => {
+    const { t, language } = useLanguage();
+
     return (
         <section className="section" style={{
             minHeight: '100vh',
@@ -29,68 +32,118 @@ const Hero = () => {
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 1.5, ease: "easeOut" }}
-                style={{ zIndex: 2, textAlign: 'center', color: '#fff' }}
+                style={{ zIndex: 2, textAlign: 'center', color: '#fff', padding: '0 20px' }}
             >
+                <div style={{
+                    display: 'inline-block',
+                    padding: '8px 24px',
+                    borderRadius: '50px',
+                    background: 'rgba(0, 0, 0, 0.35)',
+                    backdropFilter: 'blur(8px)',
+                    border: '1px solid rgba(197, 164, 109, 0.4)',
+                    marginBottom: '25px'
+                }}>
+                    <p style={{
+                        fontSize: '0.95rem',
+                        letterSpacing: '4px',
+                        color: '#FFE2A8',
+                        fontFamily: 'var(--font-serif)',
+                        fontWeight: '600',
+                        margin: 0
+                    }}>
+                        ॥ श्री गणेशाय नमः ॥
+                    </p>
+                </div>
+
                 <p style={{
                     fontSize: '1rem',
                     letterSpacing: '8px',
                     textTransform: 'uppercase',
-                    marginBottom: '40px',
+                    marginBottom: '25px',
                     fontFamily: 'var(--font-sans)',
                     fontWeight: '700',
                     color: '#FFFFFF',
-                    opacity: 1
+                    textShadow: '0 2px 10px rgba(0,0,0,0.5)'
                 }}>
-                    We're Getting Married
+                    {t('hero_wedding')}
                 </p>
 
                 <h1 style={{
-                    fontSize: 'clamp(5rem, 15vw, 8rem)',
+                    fontSize: 'clamp(3.8rem, 11vw, 7.5rem)',
                     color: '#fff',
-                    textShadow: '0 10px 40px rgba(0,0,0,0.15)',
-                    lineHeight: '0.8',
+                    textShadow: '0 10px 40px rgba(0,0,0,0.4)',
+                    lineHeight: '0.95',
                     display: 'flex',
                     flexDirection: 'column',
                     gap: '5px',
                     fontWeight: '300'
                 }}>
-                    <span>Anshul</span>
-                    <span style={{ fontSize: '0.3em', opacity: 0.6, fontFamily: 'var(--font-serif)', fontStyle: 'italic', margin: '15px 0' }}>&</span>
-                    <span>Garima</span>
+                    <span>{language === 'hi' ? 'कुशाग्र' : 'Kushagra'}</span>
+                    <span style={{ 
+                        fontSize: '0.35em', 
+                        opacity: 0.9, 
+                        fontFamily: 'var(--font-serif)', 
+                        fontStyle: 'italic', 
+                        margin: '10px 0',
+                        color: '#FFE2A8' 
+                    }}>
+                        {language === 'hi' ? 'संग' : '&'}
+                    </span>
+                    <span>{language === 'hi' ? 'महिमा' : 'Mahima'}</span>
                 </h1>
+
+                <p style={{
+                    fontSize: '1rem',
+                    letterSpacing: '4px',
+                    fontFamily: 'var(--font-sans)',
+                    color: '#F4ECE1',
+                    marginTop: '20px',
+                    textTransform: 'uppercase'
+                }}>
+                    {language === 'hi' ? 'तोमर एवं गौर परिवार' : 'Tomar & Gaur Family'}
+                </p>
 
                 <div style={{
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    gap: '30px',
-                    marginTop: '40px'
+                    gap: '25px',
+                    marginTop: '25px'
                 }}>
-                    <div style={{ height: '0.5px', background: 'rgba(255,255,255,0.3)', width: '80px' }}></div>
-                    <div style={{ fontSize: '0.8rem', opacity: 0.5 }}>✦</div>
-                    <div style={{ height: '0.5px', background: 'rgba(255,255,255,0.3)', width: '80px' }}></div>
+                    <div style={{ height: '1px', background: 'rgba(255,255,255,0.4)', width: '60px' }}></div>
+                    <div style={{ fontSize: '0.9rem', color: '#FFE2A8' }}>✦</div>
+                    <div style={{ height: '1px', background: 'rgba(255,255,255,0.4)', width: '60px' }}></div>
                 </div>
 
                 <p style={{
-                    fontSize: '1.5rem',
+                    fontSize: '1.6rem',
                     fontFamily: 'var(--font-serif)',
-                    marginTop: '25px',
+                    marginTop: '20px',
                     color: '#FFFFFF',
-                    letterSpacing: '5px',
+                    letterSpacing: '4px',
                     fontWeight: '700',
-                    opacity: 1
+                    textShadow: '0 2px 10px rgba(0,0,0,0.5)'
                 }}>
-                    19 April 2026
+                    {t('hero_date')}
+                </p>
+                <p style={{
+                    fontSize: '1rem',
+                    fontFamily: 'var(--font-serif)',
+                    color: '#FFE2A8',
+                    letterSpacing: '2px',
+                    fontStyle: 'italic'
+                }}>
+                    Jhansi • Auraiya, Uttar Pradesh
                 </p>
             </Motion.div>
 
             <Motion.div
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
-                transition={{ delay: 2, duration: 1 }}
+                transition={{ delay: 1.8, duration: 1 }}
                 style={{
                     position: 'absolute',
-                    bottom: '20px',
+                    bottom: '25px',
                     color: '#fff',
                     zIndex: 2,
                     display: 'flex',
@@ -102,19 +155,19 @@ const Hero = () => {
                 }}
             >
                 <p style={{
-                    fontSize: '0.6rem',
+                    fontSize: '0.65rem',
                     letterSpacing: '5px',
                     textTransform: 'uppercase',
                     fontFamily: 'var(--font-sans)',
                     fontWeight: 'bold',
-                    opacity: 0.9
+                    opacity: 0.95
                 }}>
-                    RSVP
+                    SCROLL DOWN
                 </p>
                 <div style={{
-                    fontSize: '1rem',
+                    fontSize: '1.2rem',
                     animation: 'bounce 2s infinite',
-                    opacity: 0.8
+                    color: '#FFE2A8'
                 }}>
                     ⌄
                 </div>

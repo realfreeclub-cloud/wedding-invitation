@@ -1,116 +1,224 @@
 import React from 'react';
-import venueSketch from '../assets/venue-sketch.png';
+import { useLanguage } from '../hooks/useLanguage';
 
 const Venue = () => {
+    const { t, language } = useLanguage();
+
+    const dibiyapurMapUrl = "https://maps.google.com/?q=Royal+Garden+Indra+Nagar+Dibiyapur+Auraiya+Uttar+Pradesh";
+    const kudriMapUrl = "https://maps.google.com/?q=Kudri+Garautha+Jhansi+Uttar+Pradesh";
+
     return (
         <section className="section" style={{
             backgroundColor: '#C5A46D',
-            padding: '100px 0',
+            padding: '110px 0',
             color: '#fff'
         }}>
-            <div className="container">
-                <div className="reveal" style={{ marginBottom: '40px' }}>
+            <div className="container" style={{ maxWidth: '1050px' }}>
+                <div className="reveal" style={{ marginBottom: '50px', textAlign: 'center' }}>
                     <h2 style={{
-                        fontSize: '5rem',
+                        fontSize: 'clamp(3rem, 7vw, 5.5rem)',
                         marginBottom: '10px',
                         color: '#fff',
                         fontFamily: 'var(--font-display)'
                     }}>
-                        The Venue
+                        {t('venue_title')}
                     </h2>
                     <p style={{
-                        fontSize: '1.2rem',
-                        color: '#fff',
-                        marginBottom: '40px',
+                        fontSize: '1.1rem',
+                        color: '#FFF8EC',
+                        marginBottom: '10px',
                         textTransform: 'uppercase',
                         letterSpacing: '3px',
-                        fontWeight: '500'
+                        fontWeight: '600'
                     }}>
-                        Where we celebrate
+                        {t('venue_subtitle')}
                     </p>
                 </div>
 
-                <div className="reveal" style={{
-                    backgroundColor: '#fff',
-                    borderRadius: '20px',
-                    padding: '40px',
-                    maxWidth: '850px',
-                    margin: '0 auto',
-                    boxShadow: '0 30px 60px rgba(0,0,0,0.15)',
-                    textAlign: 'center'
+                <div style={{
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '40px'
                 }}>
-                    <img
-                        src={venueSketch}
-                        alt="Venue Sketch"
-                        style={{
-                            width: '100%',
-                            height: 'auto',
-                            marginBottom: '30px',
-                            borderRadius: '10px'
-                        }}
-                    />
-
-                    <h3 style={{
-                        fontSize: '3rem',
-                        color: 'var(--primary)',
-                        fontFamily: 'var(--font-display)',
-                        marginBottom: '40px'
+                    {/* Main Wedding Ceremony Venue Card */}
+                    <div className="reveal" style={{
+                        backgroundColor: '#fff',
+                        borderRadius: '35px',
+                        padding: '45px 35px',
+                        boxShadow: '0 30px 70px rgba(0,0,0,0.18)',
+                        textAlign: 'center',
+                        color: 'var(--text-dark)'
                     }}>
-                        Vanashraya Corbett
-                    </h3>
-
-                    <div style={{ height: '1px', background: '#eee', width: '100%', marginBottom: '40px' }}></div>
-
-                    <div style={{ marginBottom: '40px' }}>
-                        <p style={{ fontSize: '1.1rem', marginBottom: '10px', color: 'var(--primary)', letterSpacing: '2px', textTransform: 'uppercase', fontWeight: 'bold' }}>
-                            19 April 2026 — 10:00 AM
-                        </p>
-                        <div style={{ height: '1px', background: 'var(--accent)', width: '60px', margin: '20px auto', opacity: 0.3 }}></div>
-                        <p style={{ fontSize: '1.4rem', color: 'var(--primary)', fontWeight: 'bold', fontFamily: 'var(--font-serif)' }}>
-                            Jim Corbett National Park, Bail Parao
-                        </p>
-                        <p style={{ fontSize: '1rem', color: '#666', marginTop: '5px' }}>
-                            Ramnagar, Uttarakhand 262401
-                        </p>
-                    </div>
-
-                    <div style={{
-                        width: '100%',
-                        height: '350px',
-                        borderRadius: '15px',
-                        overflow: 'hidden',
-                        border: '1px solid #eee',
-                        marginBottom: '40px'
-                    }}>
-                        <iframe
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3479.7725925340625!2d79.19019167530638!3d29.2890085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390a6de6e2655461%3A0x5128e2f3cbad9f04!2sVanashraya%20Corbett%20-%20Best%20resort%20%26%20Hotel%20in%20Jim%20Corbett%20%7C%20Best%20wedding%20destination%20in%20Jim%20Corbett!5e0!3m2!1sen!2sin!4v1741965213601!5m2!1sen!2sin"
-                            width="100%"
-                            height="100%"
-                            style={{ border: 0 }}
-                            allowFullScreen=""
-                            loading="lazy"
-                        ></iframe>
-                    </div>
-
-                    <a
-                        href="https://maps.app.goo.gl/NtkTNDovN1YPrv5Q9"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        style={{
-                            display: 'inline-flex',
-                            alignItems: 'center',
-                            justifyContent: 'center',
-                            gap: '10px',
-                            color: 'var(--primary)',
-                            textDecoration: 'none',
-                            fontSize: '0.9rem',
+                        <div style={{
+                            display: 'inline-block',
+                            padding: '6px 22px',
+                            background: 'var(--primary)',
+                            color: 'white',
+                            borderRadius: '50px',
+                            fontSize: '0.75rem',
+                            fontFamily: 'var(--font-sans)',
                             fontWeight: 'bold',
+                            letterSpacing: '2px',
                             textTransform: 'uppercase',
-                            letterSpacing: '2px'
-                        }}
-                    >
-                        <span style={{ fontSize: '1.2rem' }}>📍</span> OPEN IN MAPS
-                    </a>
+                            marginBottom: '20px'
+                        }}>
+                            👑 {language === 'hi' ? 'मुख्य विवाह स्थल' : 'MAIN WEDDING VENUE'}
+                        </div>
+
+                        <h3 style={{
+                            fontSize: 'clamp(2.4rem, 5vw, 3.8rem)',
+                            color: 'var(--primary)',
+                            fontFamily: 'var(--font-display)',
+                            marginBottom: '10px'
+                        }}>
+                            Royal Garden
+                        </h3>
+                        <p style={{
+                            fontSize: '1rem',
+                            color: 'var(--accent)',
+                            letterSpacing: '2px',
+                            textTransform: 'uppercase',
+                            fontWeight: 'bold',
+                            marginBottom: '25px'
+                        }}>
+                            9 December 2026 • {language === 'hi' ? 'विवाह संस्कार एवं बारात आगमन' : 'VIVAH SANSKAR & CEREMONY'}
+                        </p>
+
+                        <div style={{ height: '1px', background: '#f0e6d6', width: '80%', margin: '0 auto 25px auto' }}></div>
+
+                        <div style={{ marginBottom: '30px' }}>
+                            <p style={{ fontSize: '1.4rem', color: 'var(--primary)', fontWeight: 'bold', fontFamily: 'var(--font-serif)', margin: 0 }}>
+                                Indra Nagar, Dibiyapur, Auraiya
+                            </p>
+                            <p style={{ fontSize: '1.05rem', color: '#666', marginTop: '5px' }}>
+                                Uttar Pradesh, India
+                            </p>
+                        </div>
+
+                        {/* Interactive Google Map iframe */}
+                        <div style={{
+                            width: '100%',
+                            height: '340px',
+                            borderRadius: '20px',
+                            overflow: 'hidden',
+                            border: '1px solid #ebd9c0',
+                            marginBottom: '30px',
+                            boxShadow: '0 10px 30px rgba(0,0,0,0.06)'
+                        }}>
+                            <iframe
+                                src="https://maps.google.com/maps?q=Royal+Garden+Indra+Nagar+Dibiyapur+Auraiya+Uttar+Pradesh&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                                width="100%"
+                                height="100%"
+                                style={{ border: 0 }}
+                                allowFullScreen=""
+                                loading="lazy"
+                                title="Royal Garden Dibiyapur Location Map"
+                            ></iframe>
+                        </div>
+
+                        <a
+                            href={dibiyapurMapUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            style={{
+                                display: 'inline-flex',
+                                alignItems: 'center',
+                                justifyContent: 'center',
+                                gap: '10px',
+                                background: 'var(--primary)',
+                                color: '#fff',
+                                textDecoration: 'none',
+                                padding: '15px 36px',
+                                borderRadius: '50px',
+                                fontSize: '0.8rem',
+                                fontWeight: 'bold',
+                                textTransform: 'uppercase',
+                                letterSpacing: '2px',
+                                boxShadow: '0 10px 25px rgba(131, 93, 47, 0.25)',
+                                transition: 'all 0.3s ease'
+                            }}
+                        >
+                            <span>📍</span> {language === 'hi' ? 'गूगल मैप में रॉयल गार्डन देखें' : 'OPEN ROYAL GARDEN IN MAPS'}
+                        </a>
+                    </div>
+
+                    {/* Preeti Bhoj Venue Card */}
+                    <div className="reveal" style={{
+                        backgroundColor: '#FFFDF9',
+                        borderRadius: '35px',
+                        padding: '40px 35px',
+                        boxShadow: '0 25px 60px rgba(0,0,0,0.12)',
+                        textAlign: 'center',
+                        color: 'var(--text-dark)',
+                        border: '2px solid rgba(255, 255, 255, 0.4)'
+                    }}>
+                        <div style={{
+                            display: 'inline-block',
+                            padding: '6px 22px',
+                            background: 'var(--accent)',
+                            color: 'white',
+                            borderRadius: '50px',
+                            fontSize: '0.75rem',
+                            fontFamily: 'var(--font-sans)',
+                            fontWeight: 'bold',
+                            letterSpacing: '2px',
+                            textTransform: 'uppercase',
+                            marginBottom: '15px'
+                        }}>
+                            🍽️ {language === 'hi' ? 'मंडप एवं प्रीतिभोज स्थल' : 'MANDAP & PREETI BHOJ VENUE'}
+                        </div>
+
+                        <h3 style={{
+                            fontSize: 'clamp(2.2rem, 4.5vw, 3.2rem)',
+                            color: 'var(--primary)',
+                            fontFamily: 'var(--font-display)',
+                            marginBottom: '10px'
+                        }}>
+                            {language === 'hi' ? 'तोमर निवास, कुदरी' : 'Tomar Royal Residence, Kudri'}
+                        </h3>
+                        <p style={{
+                            fontSize: '0.95rem',
+                            color: 'var(--accent)',
+                            letterSpacing: '2px',
+                            textTransform: 'uppercase',
+                            fontWeight: 'bold',
+                            marginBottom: '20px'
+                        }}>
+                            7 December 2026 • 4:00 PM Onwards
+                        </p>
+
+                        <p style={{ fontSize: '1.25rem', color: 'var(--primary)', fontWeight: 'bold', fontFamily: 'var(--font-serif)', margin: '0 0 5px 0' }}>
+                            Village & Post Kudri, Tehsil Garautha
+                        </p>
+                        <p style={{ fontSize: '1rem', color: '#666', marginBottom: '25px' }}>
+                            District Jhansi, Uttar Pradesh, India
+                        </p>
+
+                        <a
+                            href={kudriMapUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            style={{
+                                display: 'inline-flex',
+                                alignItems: 'center',
+                                justifyContent: 'center',
+                                gap: '10px',
+                                background: 'transparent',
+                                border: '2px solid var(--primary)',
+                                color: 'var(--primary)',
+                                textDecoration: 'none',
+                                padding: '12px 30px',
+                                borderRadius: '50px',
+                                fontSize: '0.8rem',
+                                fontWeight: 'bold',
+                                textTransform: 'uppercase',
+                                letterSpacing: '2px',
+                                transition: 'all 0.3s ease'
+                            }}
+                        >
+                            <span>📍</span> {language === 'hi' ? 'कुदरी का मार्ग देखें' : 'DIRECTIONS TO KUDRI, JHANSI'}
+                        </a>
+                    </div>
                 </div>
             </div>
         </section>
