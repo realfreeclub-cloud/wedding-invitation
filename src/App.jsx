@@ -251,7 +251,7 @@ function App() {
                 marginTop: '20px',
                 letterSpacing: '3px'
               }}>
-                7 - 9 DECEMBER 2026
+                6 - 9 DECEMBER 2026
               </p>
               <p style={{
                 fontFamily: 'var(--font-serif)',

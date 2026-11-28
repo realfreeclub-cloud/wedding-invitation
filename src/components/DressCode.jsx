@@ -7,29 +7,36 @@ const DressCode = () => {
 
     const themes = [
         {
-            day: language === 'hi' ? '7 दिसम्बर 2026' : '7 DECEMBER, 2026',
-            event: language === 'hi' ? 'हल्दी एवं मेहंदी' : 'Haldi & Mehndi',
+            day: language === 'hi' ? '06 दिसम्बर 2026' : '06 DECEMBER, 2026',
+            event: language === 'hi' ? 'संगीत' : 'Sangeet',
+            themeLabel: language === 'hi' ? 'परिधान थीम' : 'THEME',
+            theme: language === 'hi' ? 'शानदार शाम और चमकदार परिधान' : 'Glitz, Glamour & Indo-Western',
+            color: '#835D2F'
+        },
+        {
+            day: language === 'hi' ? '07 दिसम्बर 2026' : '07 DECEMBER, 2026',
+            event: language === 'hi' ? 'हल्दी / मेहंदी' : 'Haldi / Mehndi',
             themeLabel: language === 'hi' ? 'परिधान थीम' : 'THEME',
             theme: language === 'hi' ? 'हल्दी पीला एवं मयूर हरा' : 'Mustard Yellow & Forest Green',
             color: '#A67C00'
         },
         {
-            day: language === 'hi' ? '7 दिसम्बर 2026' : '7 DECEMBER, 2026',
-            event: language === 'hi' ? 'मंडप एवं प्रीतिभोज' : 'Mandap & Preetibhoj',
+            day: language === 'hi' ? '07 दिसम्बर 2026' : '07 DECEMBER, 2026',
+            event: language === 'hi' ? 'मंडप / प्रीतिभोज' : 'Mandap / Preeti Bhoj',
             themeLabel: language === 'hi' ? 'परिधान थीम' : 'THEME',
             theme: language === 'hi' ? 'शाही भारतीय उत्सव परिधान' : 'Regal Traditional Festive',
             color: 'var(--primary)'
         },
         {
-            day: language === 'hi' ? '8 दिसम्बर 2026' : '8 DECEMBER, 2026',
-            event: language === 'hi' ? 'टीका समारोह' : 'Tika Ceremony',
+            day: language === 'hi' ? '08 दिसम्बर 2026' : '08 DECEMBER, 2026',
+            event: language === 'hi' ? 'टीका / परिक्रमा' : 'Tika / Parikrama',
             themeLabel: language === 'hi' ? 'परिधान थीम' : 'THEME',
             theme: language === 'hi' ? 'सौम्य पारंपरिक परिधान' : 'Graceful Ethnic & Pastel Hues',
             color: '#B8860B'
         },
         {
-            day: language === 'hi' ? '9 दिसम्बर 2026' : '9 DECEMBER, 2026',
-            event: language === 'hi' ? 'शुभ विवाह / बारात' : 'Shubh Vivah (Wedding)',
+            day: language === 'hi' ? '09 दिसम्बर 2026' : '09 DECEMBER, 2026',
+            event: language === 'hi' ? 'वधू आगमन' : "Bride's Arrival",
             themeLabel: language === 'hi' ? 'परिधान थीम' : 'THEME',
             theme: language === 'hi' ? 'शाही राजपूताना वैभव' : 'Royal Rajputana Splendor',
             color: '#835D2F'

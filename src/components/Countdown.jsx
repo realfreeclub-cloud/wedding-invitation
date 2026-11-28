@@ -28,8 +28,8 @@ const TimeBlock = ({ value, label }) => (
 
 const Countdown = () => {
     const { t } = useLanguage();
-    // Target is the start of wedding celebrations: December 7, 2026 at 4:00 PM (Preetibhoj start)
-    const targetDate = new Date('December 7, 2026 16:00:00').getTime();
+    // Target is the start of wedding celebrations: December 6, 2026 (Sangeet start)
+    const targetDate = new Date('December 6, 2026 18:00:00').getTime();
     
     const [timeLeft, setTimeLeft] = useState({
         days: 0,
@@ -71,7 +71,7 @@ const Countdown = () => {
                     fontWeight: 'bold',
                     marginBottom: '10px'
                 }}>
-                    7 DECEMBER 2026
+                    06 DECEMBER 2026
                 </p>
                 <h2 style={{ fontSize: 'clamp(2.5rem, 5vw, 4rem)', marginBottom: '50px', color: 'var(--text-dark)' }}>
                     {t('countdown_title')}

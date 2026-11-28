@@ -7,39 +7,49 @@ const Timeline = () => {
 
     const events = [
         {
-            date: language === 'hi' ? '7 दिसम्बर 2026' : '7 December 2026',
+            date: language === 'hi' ? '06 दिसम्बर 2026' : '06 December 2026',
+            day: language === 'hi' ? 'रविवार' : 'Sunday',
+            title: language === 'hi' ? 'संगीत' : 'Sangeet',
+            time: language === 'hi' ? 'सायं काल से' : 'Evening Onwards',
+            venue: language === 'hi' ? 'ग्राम कुदरी, गरौठा, झाँसी' : 'Village Kudri, Garautha, Jhansi',
+            description: language === 'hi'
+                ? 'मधुर संगीत, उल्लास और नृत्य के साथ संगीत संध्या का भव्य आयोजन।'
+                : 'An enchanting evening of melodious music, joyful dance performances, and family celebrations.'
+        },
+        {
+            date: language === 'hi' ? '07 दिसम्बर 2026' : '07 December 2026',
             day: language === 'hi' ? 'सोमवार' : 'Monday',
-            title: language === 'hi' ? 'हल्दी एवं मेहंदी उत्सव' : 'Haldi / Mehndi Ceremony',
+            title: language === 'hi' ? 'हल्दी / मेहंदी' : 'Haldi / Mehndi',
             time: language === 'hi' ? 'प्रातः काल से' : 'Morning Onwards',
             venue: language === 'hi' ? 'ग्राम कुदरी, गरौठा, झाँसी' : 'Village Kudri, Garautha, Jhansi',
             description: language === 'hi'
                 ? 'उल्लास, पवित्र हल्दी के लेप और पारंपरिक मेहंदी की मधुर धुनों के साथ उत्सव का शुभारंभ।'
-                : 'A sacred and joyous beginning with auspicious turmeric, vibrant henna, and traditional folk rhythms.'
+                : 'A sacred and joyous celebration with auspicious turmeric, vibrant henna, and traditional folk rhythms.'
         },
         {
-            date: language === 'hi' ? '7 दिसम्बर 2026' : '7 December 2026',
+            date: language === 'hi' ? '07 दिसम्बर 2026' : '07 December 2026',
             day: language === 'hi' ? 'सोमवार' : 'Monday',
-            title: language === 'hi' ? 'मंडप एवं प्रीतिभोज' : 'Mandap / Preetibhoj',
+            title: language === 'hi' ? 'मंडप / प्रीतिभोज' : 'Mandap / Preeti Bhoj',
             time: language === 'hi' ? 'सायं 4:00 बजे से प्रभु इच्छा तक' : 'From 4:00 PM Onwards',
             venue: language === 'hi' ? 'ग्राम व पोस्ट कुदरी, गरौठा, झाँसी' : 'Village & Post Kudri, Garautha, Jhansi',
             description: language === 'hi'
                 ? 'मंडप पूजन उपरांत आप सभी सम्मानित अतिथियों के लिए भव्य प्रीतिभोज का पावन आयोजन।'
-                : 'Mandap sacred rituals followed by the royal wedding feast (Preetibhoj) in honor of our esteemed guests.'
+                : 'Mandap sacred rituals followed by the royal wedding feast in honor of our esteemed guests.'
         },
         {
-            date: language === 'hi' ? '8 दिसम्बर 2026' : '8 December 2026',
+            date: language === 'hi' ? '08 दिसम्बर 2026' : '08 December 2026',
             day: language === 'hi' ? 'मंगलवार' : 'Tuesday',
-            title: language === 'hi' ? 'टीका समारोह' : 'Tika Ceremony',
+            title: language === 'hi' ? 'टीका / परिक्रमा' : 'Tika / Parikrama',
             time: language === 'hi' ? 'शुभ मुहुर्त में' : 'Auspicious Muhurat',
             venue: language === 'hi' ? 'पारंपरिक रीति अनुसार' : 'Traditional Auspicious Hours',
             description: language === 'hi'
                 ? 'बुजुर्गों के पावन आशीर्वाद, तिलक व शगुन के साथ वैवाहिक बंधनों की पवित्र रस्में।'
-                : 'Auspicious pre-wedding tilak rituals, seeking heartfelt blessings from elders and family members.'
+                : 'Auspicious pre-wedding tilak and parikrama rituals, seeking heartfelt blessings from elders and family members.'
         },
         {
-            date: language === 'hi' ? '9 दिसम्बर 2026' : '9 December 2026',
+            date: language === 'hi' ? '09 दिसम्बर 2026' : '09 December 2026',
             day: language === 'hi' ? 'बुधवार' : 'Wednesday',
-            title: language === 'hi' ? 'विवाह संस्कार / बारात आगमन' : 'Arrival of the Bride / Shubh Vivah',
+            title: language === 'hi' ? 'वधू आगमन (Bride\'s Arrival)' : 'Bride\'s Arrival',
             time: language === 'hi' ? 'सायं काल से' : 'Evening Onwards',
             venue: language === 'hi' ? 'रॉयल गार्डन, दिबियापुर, औरैया' : 'Royal Garden, Dibiyapur, Auraiya',
             description: language === 'hi'
@@ -94,7 +104,7 @@ const Timeline = () => {
                                     top: 0,
                                     bottom: 0,
                                     width: '6px',
-                                    background: index === 3 ? 'var(--primary)' : 'var(--accent)'
+                                    background: index === 4 ? 'var(--primary)' : 'var(--accent)'
                                 }}></div>
 
                                 {/* Date & Day Badge */}

@@ -81,7 +81,7 @@ const Venue = () => {
                             fontWeight: 'bold',
                             marginBottom: '25px'
                         }}>
-                            9 December 2026 • {language === 'hi' ? 'विवाह संस्कार एवं बारात आगमन' : 'VIVAH SANSKAR & CEREMONY'}
+                            08 December 2026 • {language === 'hi' ? 'विवाह संस्कार एवं बारात आगमन' : 'VIVAH SANSKAR & CEREMONY'}
                         </p>
 
                         <div style={{ height: '1px', background: '#f0e6d6', width: '80%', margin: '0 auto 25px auto' }}></div>
@@ -184,7 +184,7 @@ const Venue = () => {
                             fontWeight: 'bold',
                             marginBottom: '20px'
                         }}>
-                            7 December 2026 • 4:00 PM Onwards
+                            07 December 2026 • 4:00 PM Onwards
                         </p>
 
                         <p style={{ fontSize: '1.25rem', color: 'var(--primary)', fontWeight: 'bold', fontFamily: 'var(--font-serif)', margin: '0 0 5px 0' }}>

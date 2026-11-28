@@ -63,7 +63,7 @@ export default function Envelope({ onOpen }) {
                                     {language === 'hi' ? "मांगलिक परिणयोत्सव" : "Royal Wedding Invitation"}
                                 </p>
                                 <p className="text-[#C5A46D] font-serif font-bold text-xl tracking-wider">
-                                    7 - 9 December 2026
+                                    6 - 9 December 2026
                                 </p>
                                 <p className="text-stone-400 text-[11px] font-serif mt-1 italic">
                                     Jhansi • Auraiya, Uttar Pradesh

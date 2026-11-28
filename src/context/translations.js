@@ -20,7 +20,7 @@ export const translations = {
         couple_bride_residence: "Village Ranepur, Kanpur Dehat, Uttar Pradesh",
 
         hero_wedding: "We're Getting Married",
-        hero_date: "7 - 9 December 2026",
+        hero_date: "6 - 9 December 2026",
         hero_rsvp: "RSVP",
 
         countdown_title: "Counting Down to Our Auspicious Day",
@@ -34,7 +34,7 @@ export const translations = {
 
         preetibhoj_title: "Preetibhoj Invitation",
         preetibhoj_desc: "You are cordially invited to the Preetibhoj (Wedding Feast).",
-        preetibhoj_date: "7 December 2026 (Monday)",
+        preetibhoj_date: "07 December 2026 (Monday)",
         preetibhoj_time: "From 4:00 PM until arrival of guests",
         preetibhoj_venue: "Village and Post Kudri, Tehsil Garautha, District Jhansi, Uttar Pradesh",
 
@@ -95,7 +95,7 @@ export const translations = {
         couple_bride_residence: "निवास: ग्राम रानेपुर, कानपुर देहात, उत्तर प्रदेश",
 
         hero_wedding: "पावन परिणयोत्सव",
-        hero_date: "7 - 9 दिसम्बर 2026",
+        hero_date: "6 - 9 दिसम्बर 2026",
         hero_rsvp: "आरएसवीपी",
 
         countdown_title: "शुभ विवाह की उलटी गिनती",
@@ -109,7 +109,7 @@ export const translations = {
 
         preetibhoj_title: "प्रीतिभोज आमंत्रण",
         preetibhoj_desc: "आप प्रीतिभोज के इस पावन उत्सव में सपरिवार सादर आमंत्रित हैं।",
-        preetibhoj_date: "7 दिसम्बर 2026 (सोमवार)",
+        preetibhoj_date: "07 दिसम्बर 2026 (सोमवार)",
         preetibhoj_time: "सायं 4:00 बजे से प्रभु इच्छा तक",
         preetibhoj_venue: "ग्राम व पोस्ट कुदरी, तहसील गरौठा, जिला झाँसी, उत्तर प्रदेश",
 
