@@ -2,7 +2,7 @@ export const translations = {
     en: {
         welcome_title: "॥ Shri Ganeshaya Namah ॥",
         ganesh_shloka: "Vakratunda Mahakaya Suryakoti Samaprabha,\nNirvighnam Kuru Me Deva Sarva Karyeshu Sarvada.",
-        divine_blessing: "With the blessings of Goddess Riddhi and Siddhi, may Lord Ganesha, the son of Goddess Gauri, arrive with his entire family, accompanied by Lord Brahma, Lord Vishnu, Lord Mahesh and all the divine beings.",
+        divine_blessing: "With the blessings of Goddess Riddhi and Siddhi, may Lord Ganesha, the son of Goddess Gauri, arrive with His entire family, accompanied by Lord Brahma, Lord Vishnu, Lord Mahesh and all the divine beings.",
         welcome_desc: "With the infinite blessings of the Almighty and the blessings of our respected elders, we cordially invite you to celebrate this auspicious wedding occasion.",
         personal_request_title: "Special Request",
         personal_request_text: "Kindly consider this invitation card as a personal invitation from our family.",
@@ -32,8 +32,8 @@ export const translations = {
         timeline_title: "Auspicious Wedding Programme",
         timeline_subtitle: "December 2026 Ceremonies",
 
-        preetibhoj_title: "Preeti Bhoj Invitation",
-        preetibhoj_desc: "You are cordially invited to the Preeti Bhoj (Wedding Feast).",
+        preetibhoj_title: "Preetibhoj Invitation",
+        preetibhoj_desc: "You are cordially invited to the Preetibhoj (Wedding Feast).",
         preetibhoj_date: "7 December 2026 (Monday)",
         preetibhoj_time: "From 4:00 PM until arrival of guests",
         preetibhoj_venue: "Village and Post Kudri, Tehsil Garautha, District Jhansi, Uttar Pradesh",

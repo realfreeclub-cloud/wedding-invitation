@@ -15,7 +15,7 @@ const DressCode = () => {
         },
         {
             day: language === 'hi' ? '7 दिसम्बर 2026' : '7 DECEMBER, 2026',
-            event: language === 'hi' ? 'मंडप एवं प्रीतिभोज' : 'Mandap & Preeti Bhoj',
+            event: language === 'hi' ? 'मंडप एवं प्रीतिभोज' : 'Mandap & Preetibhoj',
             themeLabel: language === 'hi' ? 'परिधान थीम' : 'THEME',
             theme: language === 'hi' ? 'शाही भारतीय उत्सव परिधान' : 'Regal Traditional Festive',
             color: 'var(--primary)'

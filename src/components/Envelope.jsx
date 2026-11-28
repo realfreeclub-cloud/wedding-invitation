@@ -52,8 +52,7 @@ export default function Envelope({ onOpen }) {
                                     <img 
                                         src={weddingLogo} 
                                         alt="Logo" 
-                                        className="w-24 h-auto" 
-                                        style={{ mixBlendMode: 'multiply' }}
+                                        className="w-28 h-auto" 
                                     />
                                 </div>
                                 <h2 className="text-3xl md:text-4xl font-display text-primary mb-2 leading-tight">

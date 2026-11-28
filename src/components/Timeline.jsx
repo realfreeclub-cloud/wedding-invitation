@@ -19,12 +19,12 @@ const Timeline = () => {
         {
             date: language === 'hi' ? '7 दिसम्बर 2026' : '7 December 2026',
             day: language === 'hi' ? 'सोमवार' : 'Monday',
-            title: language === 'hi' ? 'मंडप एवं प्रीतिभोज' : 'Mandap / Preeti Bhoj',
+            title: language === 'hi' ? 'मंडप एवं प्रीतिभोज' : 'Mandap / Preetibhoj',
             time: language === 'hi' ? 'सायं 4:00 बजे से प्रभु इच्छा तक' : 'From 4:00 PM Onwards',
             venue: language === 'hi' ? 'ग्राम व पोस्ट कुदरी, गरौठा, झाँसी' : 'Village & Post Kudri, Garautha, Jhansi',
             description: language === 'hi'
                 ? 'मंडप पूजन उपरांत आप सभी सम्मानित अतिथियों के लिए भव्य प्रीतिभोज का पावन आयोजन।'
-                : 'Mandap sacred rituals followed by the royal wedding feast (Preeti Bhoj) in honor of our esteemed guests.'
+                : 'Mandap sacred rituals followed by the royal wedding feast (Preetibhoj) in honor of our esteemed guests.'
         },
         {
             date: language === 'hi' ? '8 दिसम्बर 2026' : '8 December 2026',

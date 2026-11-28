@@ -29,8 +29,7 @@ const Welcome = () => {
                             width: '260px', 
                             maxWidth: '75%', 
                             display: 'block',
-                            margin: '0 auto 10px auto',
-                            mixBlendMode: 'multiply'
+                            margin: '0 auto 10px auto'
                         }} 
                     />
 

@@ -191,10 +191,9 @@ function App() {
                   src={weddingLogo} 
                   alt="Kushagra & Mahima Wedding Logo" 
                   style={{ 
-                    width: '280px', 
+                    width: '260px', 
                     maxWidth: '80%', 
-                    opacity: 0.95,
-                    mixBlendMode: 'multiply'
+                    opacity: 0.95
                   }} 
                 />
               </div>

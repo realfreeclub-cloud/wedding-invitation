@@ -142,7 +142,7 @@ const Venue = () => {
                         </a>
                     </div>
 
-                    {/* Preeti Bhoj Venue Card */}
+                    {/* Preetibhoj Venue Card */}
                     <div className="reveal" style={{
                         backgroundColor: '#FFFDF9',
                         borderRadius: '35px',
@@ -165,7 +165,7 @@ const Venue = () => {
                             textTransform: 'uppercase',
                             marginBottom: '15px'
                         }}>
-                            🍽️ {language === 'hi' ? 'मंडप एवं प्रीतिभोज स्थल' : 'MANDAP & PREETI BHOJ VENUE'}
+                            🍽️ {language === 'hi' ? 'मंडप एवं प्रीतिभोज स्थल' : 'MANDAP & PREETIBHOJ VENUE'}
                         </div>
 
                         <h3 style={{
@@ -174,7 +174,7 @@ const Venue = () => {
                             fontFamily: 'var(--font-display)',
                             marginBottom: '10px'
                         }}>
-                            {language === 'hi' ? 'तोमर निवास, कुदरी' : 'Tomar Royal Residence, Kudri'}
+                            {language === 'hi' ? 'तोमर निवास, कुदरी' : 'Tomar Residence, Kudri'}
                         </h3>
                         <p style={{
                             fontSize: '0.95rem',

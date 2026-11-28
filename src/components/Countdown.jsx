@@ -28,7 +28,7 @@ const TimeBlock = ({ value, label }) => (
 
 const Countdown = () => {
     const { t } = useLanguage();
-    // Target is the start of wedding celebrations: December 7, 2026 at 4:00 PM (Preeti Bhoj start)
+    // Target is the start of wedding celebrations: December 7, 2026 at 4:00 PM (Preetibhoj start)
     const targetDate = new Date('December 7, 2026 16:00:00').getTime();
     
     const [timeLeft, setTimeLeft] = useState({

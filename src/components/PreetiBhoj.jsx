@@ -71,7 +71,7 @@ const PreetiBhoj = () => {
                         {t('preetibhoj_desc')}
                     </p>
 
-                    {/* Preeti Bhoj Highlights Grid */}
+                    {/* Preetibhoj Highlights Grid */}
                     <div style={{
                         display: 'grid',
                         gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
